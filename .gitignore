@@ -1,0 +1,4 @@
+*.tfstate*
+.terraform/
+authorized_keys
+*.tfvars
